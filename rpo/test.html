@@ -574,6 +574,9 @@
     .section--navy .part-label span { background: var(--yellow); color: var(--ink); }
     .section--navy .part-label::after { background: var(--line-dark); }
     @media (max-width: 768px) { .part-label { margin-bottom: 36px; font-size: 13px; } }
+    .mid-cta { background: var(--yellow); padding: 32px 40px; margin-top: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; position: relative; }
+    .mid-cta::before { content: ''; position: absolute; top: 0; right: 0; border-style: solid; border-width: 0 28px 28px 0; border-color: transparent var(--ink) transparent transparent; }
+    @media (max-width: 768px) { .mid-cta { padding: 24px 20px; margin-top: 48px; } }
   </style>
 </head>
 <body>
@@ -679,10 +682,9 @@
         <div class="tile reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><line x1="8" y1="15" x2="8" y2="17"/><line x1="12" y1="11" x2="12" y2="17"/><line x1="16" y1="8" x2="16" y2="17"/></svg><h3>毎週のレポート</h3><p>応募状況をご報告</p></div>
       </div>
       <div class="you-bar reveal"><span>貴社がやること</span><b>面接をして、<i style="font-style:normal;display:inline-block">合否を決めるだけ。</i></b></div>
+      <div class="mid-cta reveal"><p>面接以外はおまかせ。まずは30分、お話を聞かせてください。</p><a href="#contact">無料で相談する →</a></div>
     </div>
   </section>
-
-  <div class="mid-cta"><div class="container"><p>面接以外はおまかせ。まずは30分、お話を聞かせてください。</p><a href="#contact">無料で相談する →</a></div></div>
 
   <!-- なぜ実現できるのか -->
   <section class="section section--navy">
@@ -790,10 +792,9 @@
         </table>
       </div>
       <p class="price-note">※ 費用はいずれも一般的な相場に基づく目安です。</p>
+      <div class="mid-cta reveal"><p>自社の職種で採用できるか、まずは聞いてみませんか？</p><a href="#contact">無料で相談する →</a></div>
     </div>
   </section>
-
-  <div class="mid-cta"><div class="container"><p>自社の職種で採用できるか、まずは聞いてみませんか？</p><a href="#contact">無料で相談する →</a></div></div>
 
   <!-- 流れ -->
   <section class="section section--white" id="flow">
