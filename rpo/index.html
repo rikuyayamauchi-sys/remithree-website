@@ -46,6 +46,10 @@
     .lp-head-link:hover { opacity: 0.6; }
     @media (max-width: 480px) {
       .lp-head-link { display: none; } /* モバイルはフッターから遷移 */
+      .lp-head-link--col { display: inline-block; font-size: 12px; white-space: nowrap; }
+      .lp-head-nav { gap: 12px; }
+      .col-pre { display: none; }
+      .lp-head-cta { white-space: nowrap; padding: 11px 14px; font-size: 12px; letter-spacing: 0.02em; }
     }
 
     /* Hero */
@@ -454,6 +458,24 @@
     .form-group select:invalid { color: rgba(255, 255, 255, 0.5); }
     .form-group select option, .form-group select optgroup { color: #111; background: #fff; }
     @media (max-width: 768px) { .form-group select { font-size: 16px; } }
+    /* 採用コラム（最新記事）— LPから /rpo/column/ への導線 */
+    .col-lead { text-align: center; font-size: 14px; color: var(--muted); line-height: 2; margin: -8px auto 36px; max-width: 40em; }
+    .col-list { max-width: 840px; margin: 0 auto; border-bottom: 1px solid var(--line); list-style: none; padding: 0; }
+    .col-list li { border-top: 1px solid var(--line); }
+    .col-list a { display: grid; grid-template-columns: 96px 1fr 24px; gap: 20px; align-items: center; padding: 22px 8px; transition: background var(--tr); }
+    .col-list a:hover { background: var(--white); }
+    .col-date { font-size: 12px; letter-spacing: 0.06em; color: var(--muted); }
+    .col-title { font-size: 15.5px; font-weight: 700; line-height: 1.7; }
+    .col-arrow { font-weight: 700; text-align: right; }
+    .col-more { text-align: center; margin-top: 36px; }
+    .col-more a { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; padding: 14px 32px; border: 1.5px solid var(--ink); border-radius: 2px; transition: var(--tr); }
+    .col-more a:hover { background: var(--yellow); border-color: var(--yellow); }
+    @media (max-width: 600px) {
+      .col-list a { grid-template-columns: 1fr 20px; gap: 4px 12px; padding: 18px 4px; }
+      .col-date { grid-column: 1 / 2; }
+      .col-title { grid-column: 1 / 2; font-size: 14.5px; }
+      .col-arrow { grid-row: 1 / 3; grid-column: 2 / 3; }
+    }
   </style>
 </head>
 <body>
@@ -464,6 +486,7 @@
         <img src="../assets/img/logo.png" alt="Remi Three" class="logo-img">
       </a>
       <div class="lp-head-nav">
+        <a href="column/" class="lp-head-link lp-head-link--col"><span class="col-pre">採用</span>コラム</a>
         <a href="/" class="lp-head-link">会社HP</a>
         <a href="#contact" class="lp-head-cta">無料相談はこちら</a>
       </div>
@@ -819,12 +842,34 @@
     </div>
   </section>
 
+  <!-- Column -->
+  <section class="section">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <p class="sec-meta"><span class="sec-num">(08)</span><span>COLUMN</span></p>
+          <h2 class="sec-title">採用ノウハウ・コラム</h2>
+        </div>
+        <span class="sec-ghost" aria-hidden="true">COLUMN</span>
+      </div>
+      <p class="col-lead">地方企業の採用に役立つ、求人の出し方・Indeed運用・面接のコツを発信しています。</p>
+      <ul class="col-list">
+        <!-- COLUMN-LATEST:START -->
+          <li><a href="column/indeed-oubo-konai-genin-naoshikata.html"><span class="col-date">2026.12.11</span><span class="col-title">Indeedで応募が来ない5つの原因｜止まる場所の見分け方と直し方</span><span class="col-arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="column/rpo-seikou-houshuu-shitsu-miwakekata.html"><span class="col-date">2026.12.11</span><span class="col-title">RPOの成功報酬型、質の高い採用代行の見分け方｜契約前に聞く質問</span><span class="col-arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="column/kensetsugyo-saiyo-dekinai-taisaku.html"><span class="col-date">2026.12.11</span><span class="col-title">建設業で採用できないのはなぜ？地方の会社がすぐ直せる5つの対策</span><span class="col-arrow" aria-hidden="true">→</span></a></li>
+        <!-- COLUMN-LATEST:END -->
+      </ul>
+      <p class="col-more"><a href="column/">コラム一覧を見る <span aria-hidden="true">→</span></a></p>
+    </div>
+  </section>
+
   <!-- Final CTA + Form -->
   <section class="section section--navy" id="contact">
     <div class="container">
       <div class="sec-head reveal">
         <div>
-          <p class="sec-meta"><span class="sec-num">(08)</span><span>CONTACT</span></p>
+          <p class="sec-meta"><span class="sec-num">(09)</span><span>CONTACT</span></p>
           <h2 class="sec-title">無料相談</h2>
         </div>
         <span class="sec-ghost" aria-hidden="true">CONTACT</span>
