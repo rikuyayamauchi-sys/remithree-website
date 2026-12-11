@@ -506,6 +506,67 @@
       .mid-cta p { font-size: 17px; }
       .mid-cta a { width: 100%; text-align: center; }
     }
+
+    /* ===== v2: 参考LPの型を取り入れ ===== */
+    .lp-head-anchors { display: flex; gap: 22px; margin-right: 8px; }
+    .lp-head-anchors a { font-size: 13px; font-weight: 700; color: var(--ink); text-decoration: none; letter-spacing: .04em; }
+    .lp-head-anchors a:hover { color: var(--brand); }
+    .lp-head-yt { display: inline-flex; align-items: center; gap: 6px; }
+    .lp-head-yt svg { width: 18px; height: 18px; }
+    @media (max-width: 1100px) { .lp-head-anchors { display: none; } }
+    .hero-points { display: flex; gap: 12px; margin: 28px 0 14px; flex-wrap: wrap; }
+    .hero-point { background: #fff; border: 2px solid var(--ink); padding: 12px 18px; text-align: center; min-width: 140px; }
+    .hero-point small { display: block; font-size: 12px; font-weight: 700; color: var(--muted); }
+    .hero-point b { display: block; font-size: 26px; font-weight: 900; line-height: 1.3; }
+    .hero-point b em { font-style: normal; background: linear-gradient(transparent 60%, var(--yellow) 60%); }
+    .check-box { max-width: 760px; margin: 0 auto; background: #fff; border: 2px solid var(--ink); padding: 28px 36px; }
+    .check-box ul { margin: 0; padding: 0; }
+    .check-box li { list-style: none; display: flex; gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1px dashed var(--line); font-weight: 700; font-size: 17px; }
+    .check-box li:last-child { border-bottom: none; }
+    .check-box li::before { content: '✓'; flex: none; width: 28px; height: 28px; background: var(--yellow); color: var(--ink); display: grid; place-items: center; font-weight: 900; }
+    .tile-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .tile { background: var(--paper); padding: 28px 18px; text-align: center; border-top: 4px solid var(--ink); }
+    .tile svg { width: 40px; height: 40px; color: var(--brand); }
+    .tile h3 { font-size: 16px; font-weight: 800; margin: 12px 0 6px; }
+    .tile p { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.7; }
+    .you-bar { margin-top: 20px; background: var(--ink); color: #fff; display: flex; align-items: center; justify-content: center; gap: 18px; padding: 24px; flex-wrap: wrap; text-align: center; }
+    .you-bar span { background: var(--yellow); color: var(--ink); font-weight: 800; padding: 4px 12px; font-size: 13px; }
+    .you-bar b { font-size: 22px; font-weight: 900; }
+    .sym { display: block; font-size: 22px; line-height: 1.2; }
+    .sym-ok { color: var(--brand); } .sym-mid { color: #C9A400; } .sym-ng { color: #B4B4B4; }
+    .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    .step { background: #fff; border: 1px solid var(--line); padding: 22px 16px 20px; position: relative; }
+    .step:not(:last-child)::after { content: ''; position: absolute; right: -15px; top: 50%; border: 8px solid transparent; border-left-color: var(--ink); transform: translateY(-50%); z-index: 1; }
+    .step-no { font-family: var(--en); font-weight: 800; font-size: 12px; letter-spacing: .1em; color: var(--brand); }
+    .step h3 { font-size: 16px; font-weight: 800; margin: 6px 0 8px; line-height: 1.5; }
+    .step p { font-size: 13px; color: var(--muted); margin: 0 0 12px; line-height: 1.7; }
+    .step .who { display: inline-block; font-size: 11px; font-weight: 800; padding: 3px 8px; }
+    .who--you { background: var(--yellow); color: var(--ink); } .who--us { background: var(--ink); color: #fff; }
+    .yt-card { margin-top: 56px; display: grid; grid-template-columns: 160px 1fr auto; gap: 28px; align-items: center; background: #fff; border: 2px solid var(--ink); padding: 24px 32px; }
+    .yt-card img { width: 150px; height: auto; }
+    .yt-card h3 { font-size: 20px; font-weight: 900; margin: 0 0 6px; }
+    .yt-card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .yt-btn { display: inline-flex; align-items: center; gap: 10px; background: #E62117; color: #fff; padding: 16px 24px; font-weight: 800; text-decoration: none; white-space: nowrap; }
+    .yt-btn svg { width: 22px; height: 22px; }
+    @media (max-width: 768px) {
+      .hero-point { min-width: 0; flex: 1; padding: 10px 6px; }
+      .hero-point b { font-size: 19px; }
+      .check-box { padding: 16px 18px; }
+      .check-box li { font-size: 15px; }
+      .tile-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .tile { padding: 20px 10px; }
+      .tile h3 { font-size: 14px; }
+      .steps { grid-template-columns: 1fr; gap: 18px; }
+      .step:not(:last-child)::after { right: 50%; top: auto; bottom: -19px; transform: translateX(50%); border-left-color: transparent; border-top-color: var(--ink); }
+      .yt-card { grid-template-columns: 1fr; text-align: center; padding: 24px 18px; gap: 14px; }
+      .yt-card img { margin: 0 auto; width: 120px; }
+      .yt-btn { justify-content: center; }
+      .you-bar b { font-size: 17px; }
+      .price-table td:first-child, .price-table th:first-child { width: 58%; }
+      .price-table td, .price-table th { padding-left: 12px; padding-right: 10px; font-size: 14px; }
+      .price-table th { white-space: normal; }
+    }
+    .price-zero .nb { display: inline-block; }
   </style>
 </head>
 <body>
@@ -516,6 +577,7 @@
         <img src="../assets/img/logo.png" alt="Remi Three" class="logo-img">
       </a>
       <div class="lp-head-nav">
+        <nav class="lp-head-anchors"><a href="#service">サービス</a><a href="#price">料金</a><a href="#flow">流れ</a><a href="#faq">よくある質問</a><a href="https://www.youtube.com/@kimarumade" target="_blank" rel="noopener" class="lp-head-yt"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#E62117" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .6 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.8 31 31 0 0 0-.4-4.8z"/><path fill="#fff" d="M9.8 15.1V8.9l5.4 3.1z"/></svg>YouTube</a></nav>
         <a href="column/" class="lp-head-link lp-head-link--col"><span class="col-pre">採用</span>コラム</a>
         <a href="/" class="lp-head-link">会社HP</a>
         <a href="#contact" class="lp-head-cta">無料相談はこちら</a>
@@ -545,9 +607,12 @@
       <p class="lp-hero-lead">
         Indeed・求人ボックスでの集客から、応募者対応・面接の日程調整まで弊社が代行。<br><strong>貴社がやるのは、面接だけ。</strong>
       </p>
-      <p class="lp-note">
-        ※ ご負担は広告費の実費（月1〜5万円程度）のみ。手数料は0円です。
-      </p>
+      <div class="hero-points">
+        <div class="hero-point"><small>初期費用</small><b><em>0</em>円</b></div>
+        <div class="hero-point"><small>月額固定費</small><b><em>0</em>円</b></div>
+        <div class="hero-point"><small>貴社の作業</small><b><em>面接</em>だけ</b></div>
+      </div>
+      <p class="lp-note">※ 広告費の実費（月1〜5万円程度）のみご負担いただきます。</p>
       <a href="#contact" class="lp-cta-btn">無料で相談する</a>
       <p class="lp-cta-sub">オンライン30分 / 売り込みは一切いたしません</p>
     </div>
@@ -577,30 +642,19 @@
         </div>
         <span class="sec-ghost" aria-hidden="true">PROBLEM</span>
       </div>
-      <div class="worry-grid">
-        <div class="worry-card reveal">
-          <div class="worry-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-          <h3>採用に時間を割けない</h3>
-          <p>連絡が後回しになり、応募者を逃している。</p>
-        </div>
-        <div class="worry-card reveal">
-          <div class="worry-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 12h.01M18 12h.01"/></svg></div>
-          <h3>広告費が掛け捨てになる</h3>
-          <p>広告に払っても、応募がゼロのことがある。</p>
-        </div>
-        <div class="worry-card reveal">
-          <div class="worry-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></div>
-          <h3>採用のやり方がわからない</h3>
-          <p>媒体選びも求人票も、相談できる人がいない。</p>
-        </div>
-      </div>
+      <div class="check-box reveal"><ul>
+        <li>応募者への連絡が後回しになり、取りこぼしている</li>
+        <li>求人広告にお金を払っても、応募がゼロのことがある</li>
+        <li>媒体選びや求人票の書き方を、相談できる人がいない</li>
+        <li>採用担当がいなくて、社長や現場が片手間でやっている</li>
+      </ul></div>
       <div class="worry-arrow" aria-hidden="true"></div>
       <p class="worry-answer">地方企業の採用を、<em class="hl">まるごと</em><span style="display:inline-block">お任せください。</span></p>
     </div>
   </section>
 
   <!-- サービス範囲 -->
-  <section class="section section--white">
+  <section class="section section--white" id="service">
     <div class="container">
       <div class="sec-head reveal">
         <div>
@@ -609,25 +663,20 @@
         </div>
         <span class="sec-ghost" aria-hidden="true">SERVICE</span>
       </div>
-      <div class="role-grid">
-        <div class="role-card role-card--us reveal">
-          <h3>キマルマデがやること</h3>
-          <ul>
-            <li>採用戦略・求人票の作成</li>
-            <li>Indeed・求人ボックスの広告運用</li>
-            <li>応募者への即日連絡</li>
-            <li>面接の日程調整・リマインド</li>
-            <li>毎週の応募状況レポート</li>
-          </ul>
-        </div>
-        <div class="role-card role-card--you reveal">
-          <h3>貴社がやること</h3>
-          <p class="role-big">面接をして、<br>合否を決める。<br><em>それだけ</em>です。</p>
-          <p class="role-note">合否のご連絡も代行できます。</p>
-        </div>
+      <p class="sec-lead">キマルマデが代行すること</p>
+      <div class="tile-grid">
+        <div class="tile reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg><h3>採用戦略</h3><p>誰をどう集めるかを設計</p></div>
+        <div class="tile reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg><h3>求人票の作成</h3><p>応募が集まる原稿に</p></div>
+        <div class="tile reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-8v18L3 13z"/><path d="M7 12v6a2 2 0 0 0 4 0v-4"/></svg><h3>広告運用</h3><p>Indeed・求人ボックス</p></div>
+        <div class="tile reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><h3>応募者への即日連絡</h3><p>取りこぼしを防ぐ</p></div>
+        <div class="tile reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><h3>日程調整・リマインド</h3><p>面接の当日欠席を防ぐ</p></div>
+        <div class="tile reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><line x1="8" y1="15" x2="8" y2="17"/><line x1="12" y1="11" x2="12" y2="17"/><line x1="16" y1="8" x2="16" y2="17"/></svg><h3>毎週のレポート</h3><p>応募状況をご報告</p></div>
       </div>
+      <div class="you-bar reveal"><span>貴社がやること</span><b>面接をして、<i style="font-style:normal;display:inline-block">合否を決めるだけ。</i></b></div>
     </div>
   </section>
+
+  <div class="mid-cta"><div class="container"><p>面接以外はおまかせ。まずは30分、お話を聞かせてください。</p><a href="#contact">無料で相談する →</a></div></div>
 
   <div class="chapter"><div class="container"><span class="chapter-no">PART 2</span><span class="chapter-t">料金のしくみ</span></div></div>
 
@@ -659,7 +708,7 @@
   </section>
 
   <!-- 料金 -->
-  <section class="section">
+  <section class="section" id="price">
     <div class="container">
       <div class="sec-head reveal">
         <div>
@@ -669,7 +718,7 @@
         <span class="sec-ghost" aria-hidden="true">PRICE</span>
       </div>
       <div class="price-hero reveal">
-        <p class="price-zero">初期費用 <span class="num">0</span>円　／　月額固定費 <span class="num">0</span>円</p>
+        <p class="price-zero"><span class="nb">初期費用 <span class="num">0</span>円</span>　／　<span class="nb">月額固定費 <span class="num">0</span>円</span></p>
         <p>費用が発生するのは、採用が決まったときだけ。</p>
       </div>
       <div class="table-scroll">
@@ -706,31 +755,31 @@
           <tbody>
             <tr>
               <td>費用の目安</td>
-              <td>20〜100万円</td>
-              <td>月5〜20万円<br>（年60〜240万円）</td>
-              <td>年収の30〜35%<br>（約100〜130万円）</td>
-              <td class="col-us">成果報酬30万円〜<br>＋広告費実費</td>
+              <td><span class="sym sym-mid">△</span>20〜100万円</td>
+              <td><span class="sym sym-mid">△</span>年60〜240万円</td>
+              <td><span class="sym sym-ng">×</span>約100〜130万円</td>
+              <td class="col-us"><span class="sym sym-ok">◎</span>30万円〜＋広告費</td>
             </tr>
             <tr>
               <td>採用できなかった場合</td>
-              <td>費用は全額発生</td>
-              <td>費用は全額発生</td>
-              <td>0円</td>
-              <td class="col-us">広告費実費のみ</td>
+              <td><span class="sym sym-ng">×</span>費用は全額発生</td>
+              <td><span class="sym sym-ng">×</span>費用は全額発生</td>
+              <td><span class="sym sym-ok">◎</span>0円</td>
+              <td class="col-us"><span class="sym sym-ok">◎</span>広告費の実費のみ</td>
             </tr>
             <tr>
               <td>応募対応・選考の代行</td>
-              <td>なし</td>
-              <td>あり</td>
-              <td>なし<br>（紹介のみ）</td>
-              <td class="col-us">あり<br>（面接以外すべて）</td>
+              <td><span class="sym sym-ng">×</span>なし</td>
+              <td><span class="sym sym-ok">◎</span>あり</td>
+              <td><span class="sym sym-ng">×</span>紹介のみ</td>
+              <td class="col-us"><span class="sym sym-ok">◎</span>面接以外すべて</td>
             </tr>
             <tr>
               <td>採用コンサルティング</td>
-              <td>なし</td>
-              <td>プランによる</td>
-              <td>なし</td>
-              <td class="col-us">無料で付帯</td>
+              <td><span class="sym sym-ng">×</span>なし</td>
+              <td><span class="sym sym-mid">△</span>プランによる</td>
+              <td><span class="sym sym-ng">×</span>なし</td>
+              <td class="col-us"><span class="sym sym-ok">◎</span>無料で付帯</td>
             </tr>
           </tbody>
         </table>
@@ -744,7 +793,7 @@
   <div class="chapter"><div class="container"><span class="chapter-no">PART 3</span><span class="chapter-t">始め方と運営会社</span></div></div>
 
   <!-- 流れ -->
-  <section class="section section--white">
+  <section class="section section--white" id="flow">
     <div class="container">
       <div class="sec-head reveal">
         <div>
@@ -753,42 +802,12 @@
         </div>
         <span class="sec-ghost" aria-hidden="true">FLOW</span>
       </div>
-      <div class="flow-list">
-        <div class="flow-item reveal">
-          <div class="flow-num">01</div>
-          <div>
-            <h3>無料相談（オンライン30分）<span class="flow-tag flow-tag--you">貴社</span></h3>
-            <p>採用できる見込みと費用の目安を、その場でお答えします。</p>
-          </div>
-        </div>
-        <div class="flow-item reveal">
-          <div class="flow-num">02</div>
-          <div>
-            <h3>採用戦略・求人設計<span class="flow-tag flow-tag--us">弊社</span></h3>
-            <p>求人票は弊社が作成。貴社は確認するだけです。</p>
-          </div>
-        </div>
-        <div class="flow-item reveal">
-          <div class="flow-num">03</div>
-          <div>
-            <h3>掲載開始・広告運用<span class="flow-tag flow-tag--us">弊社</span></h3>
-            <p>毎週データを見て改善し、レポートでご報告します。</p>
-          </div>
-        </div>
-        <div class="flow-item reveal">
-          <div class="flow-num">04</div>
-          <div>
-            <h3>応募者対応・日程調整<span class="flow-tag flow-tag--us">弊社</span></h3>
-            <p>応募にすぐ連絡し、面接日程を決めてお繋ぎします。</p>
-          </div>
-        </div>
-        <div class="flow-item reveal">
-          <div class="flow-num">05</div>
-          <div>
-            <h3>面接・採用決定<span class="flow-tag flow-tag--you">貴社</span></h3>
-            <p>入社が決まって、初めて費用が発生します。</p>
-          </div>
-        </div>
+      <div class="steps">
+        <div class="step reveal"><span class="step-no">STEP 01</span><h3>無料相談</h3><p>オンライン30分。採用の見込みと費用をお答えします。</p><span class="who who--you">貴社</span></div>
+        <div class="step reveal"><span class="step-no">STEP 02</span><h3>求人づくり</h3><p>求人票は弊社が作成。貴社は確認だけ。</p><span class="who who--us">弊社</span></div>
+        <div class="step reveal"><span class="step-no">STEP 03</span><h3>掲載・広告運用</h3><p>毎週データを見て改善します。</p><span class="who who--us">弊社</span></div>
+        <div class="step reveal"><span class="step-no">STEP 04</span><h3>応募者対応</h3><p>すぐ連絡し、面接日程を決めます。</p><span class="who who--us">弊社</span></div>
+        <div class="step reveal"><span class="step-no">STEP 05</span><h3>面接・採用決定</h3><p>入社が決まって初めて費用が発生。</p><span class="who who--you">貴社</span></div>
       </div>
     </div>
   </section>
@@ -827,9 +846,9 @@
   </section>
 
   <!-- FAQ -->
-  <div class="chapter"><div class="container"><span class="chapter-no">PART 4</span><span class="chapter-t">よくある質問・コラム</span></div></div>
+  <div class="chapter"><div class="container"><span class="chapter-no">PART 4</span><span class="chapter-t">よくある質問・コラム・動画</span></div></div>
 
-  <section class="section section--white">
+  <section class="section section--white" id="faq">
     <div class="container">
       <div class="sec-head reveal">
         <div>
@@ -890,6 +909,11 @@
         <!-- COLUMN-LATEST:END -->
       </ul>
       <p class="col-more"><a href="column/">コラム一覧を見る <span aria-hidden="true">→</span></a></p>
+      <div class="yt-card reveal">
+        <img src="../assets/img/kimarukun.png" alt="キマルマデ公式キャラクター キマルくん" loading="lazy">
+        <div><h3>YouTubeでも採用のコツを発信中</h3><p>1分で見られるショート動画で、求人の出し方や面接のコツを解説しています。</p></div>
+        <a href="https://www.youtube.com/@kimarumade" target="_blank" rel="noopener" class="yt-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .6 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.8 31 31 0 0 0-.4-4.8z"/><path fill="#E62117" d="M9.8 15.1V8.9l5.4 3.1z"/></svg>YouTubeを見る</a>
+      </div>
     </div>
   </section>
 
