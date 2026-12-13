@@ -1707,3 +1707,9 @@ em.hl {
 
   .marquee-item { font-size: 12px; letter-spacing: 0.16em; }
 }
+
+/* ============ HP本体は白背景（2026-12-13。キマルマデLPは生成りのまま＝メリハリ） ============ */
+body.hp { --paper: #FFFFFF; --line: #E4E4E8; }
+body.hp .section--white { background: #F5F6F8; }
+body.hp .svc-row:hover { background: #F5F6F8; }
+body.hp .section--white .svc-row:hover { background: #FFFFFF; }
