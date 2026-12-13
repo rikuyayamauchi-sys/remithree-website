@@ -1710,6 +1710,7 @@ em.hl {
 
 /* ============ HP本体は白背景（2026-12-13。キマルマデLPは生成りのまま＝メリハリ） ============ */
 body.hp { --paper: #FFFFFF; --line: #E4E4E8; }
-body.hp .section--white { background: #F5F6F8; }
-body.hp .svc-row:hover { background: #F5F6F8; }
-body.hp .section--white .svc-row:hover { background: #FFFFFF; }
+body.hp .section--white { background: #FFFFFF; }
+body.hp .svc-row:hover { background: #F7F7F9; }
+body.hp .section--white .svc-row:hover { background: #F7F7F9; }
+body.hp .header.scrolled { background: rgba(255, 255, 255, 0.94); }
